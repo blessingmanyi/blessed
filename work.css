@@ -6,6 +6,7 @@ justify-content: space-evenly;
 font-family: sans-serif;
 font-size: 30px;
 align-items: center;
+color: white;
 }
 ul{
     display: flex;
@@ -98,15 +99,18 @@ ion-icon{
 
 h1{
     font-size: 50px;
+    color: white;
 }
 h2{
     margin-left: 500px;
     margin-bottom: 0px;
     font-size: 40px;
+    color: white;
 }
 h3{
   margin-left: 500px;   
     font-size: 40px;
+    color: white;
 }
 .third{
     height:250px;
@@ -189,9 +193,38 @@ position: relative;
 }
 #data{
   position: absolute;
-  left: 40;
+  left: 60%;
+  top: 25%;
+
 }
 #base{
   position: absolute;
-  top: 24;
+  top: 40%;
+    left: 56%;
+}
+#cpro{
+position: absolute;
+ top: 25%;
+ left: 80%;
+}
+#program{
+position: absolute;
+ top: 37%;
+ left: 80%;
+}
+.paragraph{
+    margin-left: 35%;
+    font-family: italic;
+    font-size: 20px;
+    color: white;
+}
+.button{
+    margin-left: 40%;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+form{
+    width: 30px;
+    margin-left: 44%;
+    margin-top: 20px;
 }
